@@ -21,7 +21,7 @@ export default function Tutorials(){
   <header className="rounded-2xl bg-slate-900 p-6 text-white">
    <p className="text-xs font-semibold uppercase tracking-widest text-green-300">Prakshal IT Academy · A+ Hardware</p>
    <h1 className="mt-2 text-3xl font-bold">Hardware Tutorials</h1>
-   <p className="mt-2 text-sm text-slate-300">New logsheet syllabus · 11 chapters · 42 lessons · Hinglish · 60 course hours</p>
+   <p className="mt-2 text-sm text-slate-300">11 chapters · {all.length} lessons · Hinglish · 60 course hours</p>
    <div className="mt-4 flex items-center justify-between text-sm"><span>Your learning progress</span><strong>{completed.length}/{all.length} topics</strong></div>
    <div className="mt-2 h-2 overflow-hidden rounded bg-slate-700"><div className="h-full rounded bg-green-400" style={{width:completed.length/all.length*100+'%'}}/></div>
   </header>
